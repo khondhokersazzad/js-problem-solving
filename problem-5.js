@@ -1,16 +1,15 @@
-//Find the Maximum Number
-//Write a function that takes an array of numbers and returns the largest number.
+// Problem 5: Remove Duplicates from an Array
+// Write a function that removes all duplicate numbers from an array.
 
 
-const findMax = (arr) =>{
-  let max = arr[0];
-  for(let i = 0; i< arr.length; i++){
-    if( arr[i] > max){
-      max =arr[i];
+const removeDuplicate = (arr) =>{
+  let uniqueArr = [];
+  for(let num of arr ){
+    if(!uniqueArr.includes(num)){
+      uniqueArr.push(num);
     }
   }
-  return max;
+  return uniqueArr;
 }
 
-
-console.log(findMax([4,58,6,10,5]));
+console.log(removeDuplicate([1, 2, 2, 3, 4, 4]))
